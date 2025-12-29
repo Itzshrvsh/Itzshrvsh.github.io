@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{APP_NAME}} - NextGen App Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header style="padding: 2rem 1rem; text-align: left;">
+        <div class="container" style="margin: 0 auto;">
+            <a href="../index.html" style="color: var(--primary); text-decoration: none; font-weight: bold;">&larr; Back to Catalog</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="app-detail">
+            <div class="app-image">
+                <img src="../../images/{{APP_IMAGE}}" alt="{{APP_NAME}}">
+            </div>
+            <div class="app-info">
+                <span class="tag">{{CATEGORY}}</span>
+                <h1>{{APP_NAME}}</h1>
+                <p>{{DESCRIPTION}}</p>
+                
+                <a href="../../apks/{{APK_FILE}}" class="download-btn">Download APK</a>
+
+                <div class="features">
+                    <h2>Key Features</h2>
+                    <ul class="feature-list">
+                        {{FEATURE_LIST}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 4rem 1rem; color: var(--text-dim); border-top: 1px solid var(--border); margin-top: 4rem;">
+        <p>&copy; 2025 NextGen App Store. AI Powered Curation.</p>
+    </footer>
+</body>
+</html>

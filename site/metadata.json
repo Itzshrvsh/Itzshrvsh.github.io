@@ -1,0 +1,15 @@
+{
+    "app": {
+        "name": "TaskMaster",
+        "category": "Productivity",
+        "description": "Streamline your workflow with TaskMaster, a powerful task management tool designed to help you stay organized and focused. With its intuitive interface and robust features, you'll be able to prioritize tasks, set reminders, and track progress in no time. Say goodbye to task overload and hello to increased productivity!",
+        "features": [
+            "Prioritize tasks using customizable lists and filters",
+            "Set reminders and notifications for impending deadlines",
+            "Track progress with detailed statistics and analytics",
+            "Integrate with popular calendar apps for seamless scheduling"
+        ],
+        "ad_copy": "Take control of your day with TaskMaster: The ultimate task management companion!",
+        "image": "default_app_icon.png"
+    }
+}
